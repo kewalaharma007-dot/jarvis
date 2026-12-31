@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "JARVIS Windows PC Bridge",
+  "version": "1.0.0",
+  "description": "Secure local bridge connecting your JARVIS HUD web app to Chrome browser control and the local Windows Python Native Messaging agent.",
+  "permissions": [
+    "nativeMessaging",
+    "tabs",
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "http://localhost:3000/*",
+    "http://127.0.0.1:3000/*",
+    "https://*.run.app/*",
+    "https://web.whatsapp.com/*",
+    "https://*/*",
+    "http://*/*"
+  ],
+  "background": {
+    "service_worker": "service_worker.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://localhost:3000/*",
+        "http://127.0.0.1:3000/*",
+        "https://ais-dev-s7wme2bygho24zpltgpeir-910100197486.asia-southeast1.run.app/*",
+        "https://ais-pre-s7wme2bygho24zpltgpeir-910100197486.asia-southeast1.run.app/*"
+      ],
+      "js": ["content_bridge.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "externally_connectable": {
+    "matches": [
+      "http://localhost:3000/*",
+      "http://127.0.0.1:3000/*",
+      "https://ais-dev-s7wme2bygho24zpltgpeir-910100197486.asia-southeast1.run.app/*",
+      "https://ais-pre-s7wme2bygho24zpltgpeir-910100197486.asia-southeast1.run.app/*"
+    ]
+  },
+  "action": {
+    "default_title": "JARVIS Windows PC Bridge",
+    "default_popup": "popup.html"
+  }
+}

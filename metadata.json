@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS - Personal AI System",
+  "description": "Futuristic Iron Man-inspired AI voice assistant HUD with Web Speech API, Gemini AI brain, simulated WhatsApp calls and messaging, tasks, reminders, notes, and system telemetry.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

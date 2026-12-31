@@ -1,0 +1,9 @@
+{
+  "name": "com.jarvis.windows_agent",
+  "description": "JARVIS Secure Windows PC Control Native Messaging Host",
+  "path": "C:\\JARVIS\\windows-bridge\\native-host\\run_agent.bat",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://REPLACE_WITH_YOUR_EXTENSION_ID/"
+  ]
+}
